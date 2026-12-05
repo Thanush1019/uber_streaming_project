@@ -4,7 +4,7 @@ from pyspark.sql.types import *
 
 
 # Event Hubs configuration
-EH_NAMESPACE  = "uberevents"
+EH_NAMESPACE  = "uberevents-eh"
 EH_NAME = "ubertopic"
 
 
