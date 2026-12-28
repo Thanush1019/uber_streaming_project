@@ -5,7 +5,7 @@ from pyspark.sql.types import *
 
 # Event Hubs configuration
 EH_NAMESPACE  = "uberevents"
-EH_NAME = "ubertopic"
+EH_NAME = "ubertopic" 
 
 
 EH_CONN_STR  = spark.conf.get("connection_string")
